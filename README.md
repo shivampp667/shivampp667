@@ -87,13 +87,6 @@
 
 ---
 
----
-
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shivampp667&theme=tokyo-night&hide_border=true)](https://github.com/shivampp667)
-
----
 
 ## 🎯 Currently Working On
 
