@@ -3,7 +3,17 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:4c1d95,100:9333ea&height=230&section=header&text=Shivam%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20CSE%20AI&descAlignY=60" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Frontend+Developer;Computer+Science+%26+AI+Student;Building+Modern+Web+Applications;Open+to+Internship+Opportunities)](https://git.io/typing-svg)
+<h3 align="center">
+  Frontend Developer | CSE AI Student
+</h3>
+
+<p align="center">
+  Java • JavaScript • React • TypeScript
+</p>
+
+<p align="center">
+  🚀 Open to Internships & Developer Opportunities
+</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=vercel)](https://shivam-developer-portfolio-one.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shivam-kumar-468743319/)
